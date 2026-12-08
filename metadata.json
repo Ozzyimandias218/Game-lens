@@ -1,0 +1,6 @@
+{
+  "name": "GameLens AI: Lens Arcade",
+  "description": "Playable 2D virtual arcade where an AI lens agent inspects Steam player reviews, verifies statistics, and delivers tailored game fit verdicts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
